@@ -1,0 +1,12 @@
+bleak
+Ollama
+python-dotenv
+faster-whisper
+sounddevice
+numpy
+kokoro-onnx
+misaki-fork
+chromadb
+rank-bm25
+sentence-transformers
+pypdf
